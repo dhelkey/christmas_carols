@@ -1,6 +1,8 @@
 selected_verses.json
 score_layout_report.json
 selected_verses.json
+musicmxl/
+*.txt
 !/*.pdf
 !/LICENSE
 !/.gitignore
