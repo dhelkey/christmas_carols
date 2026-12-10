@@ -1,0 +1,1596 @@
+<?xml version='1.0' encoding='utf-8'?>
+<score-partwise version="4.0">
+  <work>
+    <work-title>The First Noel</work-title>
+  </work>
+  <movement-title>The First Noel</movement-title>
+  <identification>
+    <creator type="composer">Words: Traditional English (before 1833); Tune: THE FIRST NOEL; traditional English</creator>
+    <encoding>
+      <software>Carol source generator</software>
+    </encoding>
+  </identification>
+  <part-list>
+    <score-part id="P1">
+      <part-name>Voice</part-name>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1" implicit="yes">
+      <attributes>
+        <divisions>4</divisions>
+        <key>
+          <fifths>2</fifths>
+        </key>
+        <time>
+          <beats>3</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>The</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>They</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>And</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>This</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot />
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>first</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>looked</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>by</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>star</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>begin</syllabic>
+          <text>No</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>up</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>the</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>drew</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <type>half</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>end</syllabic>
+          <text>el</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>and</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>light</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>nigh</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>the</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>saw</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>of</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>to</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>begin</syllabic>
+          <text>an</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>a</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>that</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>the</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>end</syllabic>
+          <text>gel</text>
+        </lyric>
+        <lyric number="2">
+          <extend type="continue" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>did</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>same</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>begin</syllabic>
+          <text>north</text>
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <type>half</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>say</text>
+          <end-line />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>star,</text>
+          <end-line />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>star</text>
+          <end-line />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>end</syllabic>
+          <text>west,</text>
+          <end-line />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>Was</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>begin</syllabic>
+          <text>Shin</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>Three</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>O’er</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>to</text>
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>begin</syllabic>
+          <text>cer</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>end</syllabic>
+          <text>ing</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>Wise</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>begin</syllabic>
+          <text>Beth</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>end</syllabic>
+          <text>tain</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>poor</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>Men</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>middle</syllabic>
+          <text>le</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>begin</syllabic>
+          <text>shep</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>east</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>came</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>end</syllabic>
+          <text>hem</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>end</syllabic>
+          <text>herds</text>
+          <end-line />
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>begin</syllabic>
+          <text>be</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>from</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>it</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>fields</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>end</syllabic>
+          <text>yond</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>begin</syllabic>
+          <text>coun</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>took</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>as</text>
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>they</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>them</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>end</syllabic>
+          <text>try</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>its</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="9">
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <type>half</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>lay;</text>
+          <end-line />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>far;</text>
+          <extend type="start" />
+          <end-line />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>far;</text>
+          <end-line />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>rest;</text>
+          <extend type="start" />
+          <end-line />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>In</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>To</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>And</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>And</text>
+        </lyric>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot />
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>fields</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>to</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>seek</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>there</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <extend type="continue" />
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>the</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>for</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>it</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>where</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <type>half</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>they</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>earth</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>King</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>did</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>lay</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>it</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>was</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>both</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>begin</syllabic>
+          <text>keep</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>gave</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>their</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>stop</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>their</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>great</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>begin</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>and</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <type>half</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>sheep,</text>
+          <end-line />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>light,</text>
+          <end-line />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>end</syllabic>
+          <text>tent,</text>
+          <end-line />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>stay,</text>
+          <end-line />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>On</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>And</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>And</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>Right</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>so</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>to</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>begin</syllabic>
+          <text>o</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="14">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>cold</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>it</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>begin</syllabic>
+          <text>fol</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>end</syllabic>
+          <text>ver</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>begin</syllabic>
+          <text>win</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>begin</syllabic>
+          <text>con</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>end</syllabic>
+          <text>low</text>
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>end</syllabic>
+          <text>ter’s</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>middle</syllabic>
+          <text>tin</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>night</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>end</syllabic>
+          <text>ued</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>star</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>place</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>that</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>both</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>begin</syllabic>
+          <text>wher</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>where</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>was</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>day</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>end</syllabic>
+          <text>e’er</text>
+          <extend type="start" />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>begin</syllabic>
+          <text>Je</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="2">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="3">
+          <extend type="stop" />
+        </lyric>
+        <lyric number="4">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>so</text>
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>and</text>
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>it</text>
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>end</syllabic>
+          <text>sus</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="17" implicit="yes">
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <type>half</type>
+        <lyric number="1" name="verse 1">
+          <syllabic>single</syllabic>
+          <text>deep.</text>
+          <end-line />
+        </lyric>
+        <lyric number="2" name="verse 2">
+          <syllabic>single</syllabic>
+          <text>night.</text>
+          <end-line />
+        </lyric>
+        <lyric number="3" name="verse 3">
+          <syllabic>single</syllabic>
+          <text>went.</text>
+          <end-line />
+        </lyric>
+        <lyric number="4" name="verse 4">
+          <syllabic>single</syllabic>
+          <text>lay.</text>
+          <end-line />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="18" implicit="yes">
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="refrain">
+          <syllabic>begin</syllabic>
+          <text>No</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="19">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot />
+        <lyric number="1" name="refrain">
+          <syllabic>end</syllabic>
+          <text>el,</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="refrain">
+          <syllabic>begin</syllabic>
+          <text>No</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="20">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <type>half</type>
+        <lyric number="1" name="refrain">
+          <syllabic>end</syllabic>
+          <text>el,</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1" name="refrain">
+          <syllabic>begin</syllabic>
+          <text>No</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="21">
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <type>half</type>
+        <lyric number="1" name="refrain">
+          <syllabic>end</syllabic>
+          <text>el,</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="refrain">
+          <syllabic>begin</syllabic>
+          <text>No</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="22">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <type>half</type>
+        <dot />
+        <lyric number="1" name="refrain">
+          <syllabic>end</syllabic>
+          <text>el,</text>
+          <end-line />
+        </lyric>
+      </note>
+    </measure>
+    <measure number="23">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="refrain">
+          <syllabic>single</syllabic>
+          <text>Born</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="refrain">
+          <syllabic>single</syllabic>
+          <text>is</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="refrain">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="24">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="refrain">
+          <syllabic>single</syllabic>
+          <text>King</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="refrain">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="25">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="refrain">
+          <syllabic>begin</syllabic>
+          <text>Is</text>
+          <extend type="start" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <extend type="stop" />
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1" name="refrain">
+          <syllabic>middle</syllabic>
+          <text>ra</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="26" implicit="yes">
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <type>half</type>
+        <lyric number="1" name="refrain">
+          <syllabic>end</syllabic>
+          <text>el.</text>
+          <end-line />
+        </lyric>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+</score-partwise>
