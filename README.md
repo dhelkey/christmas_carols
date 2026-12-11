@@ -1,5 +1,7 @@
 # Traditional Christmas Carols
 
+Selected Christmas carol lyrics in a vareity of formats, ready for print or electronic display.
+
 ## Carols
 
 1. O Come, All Ye Faithful
