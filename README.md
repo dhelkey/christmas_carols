@@ -25,8 +25,6 @@
 | [Two Carols per Page](Christmas_Carols_Two_Per_Page_Lyrics.pdf) | Portrait, lyrics only |
 | [Full Numbered Lyrics](Full_Numbered_Lyrics.pdf) | All available verses, numbered |
 
-To print the booklet, print double-sided in landscape orientation and flip on the short edge. The pages are already in booklet order.
-
 ## License
 
-The traditional lyrics and melodies are public domain in the United States. These files may be freely used, printed, reproduced and distributed in accordance with the [license](LICENSE).
+[MIT License](LICENSE)
