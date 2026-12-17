@@ -2,7 +2,7 @@
 selected_verses.json
 score_layout_report.json
 selected_verses.json
-musicmxml/
+musicxml/
 *.txt
 !/*.pdf
 !/LICENSE
