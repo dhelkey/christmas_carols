@@ -1,4 +1,5 @@
 # Traditional Christmas Carols
+[![GitHub Release](https://img.shields.io/github/v/release/dhelkey/christmas_carols)](https://github.com/dhelkey/christmas_carols/releases/latest)
 
 Selected Christmas carol lyrics and sheet music in a variety of formats, ready for print or electronic display. 
 
