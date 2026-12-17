@@ -1,6 +1,6 @@
 # Traditional Christmas Carols
 
-Selected Christmas carol lyrics and sheet music in a variety of formats, ready for print or electronic display.
+Selected Christmas carol lyrics and sheet music in a variety of formats, ready for print or electronic display. 
 
 
 ## PDF Files
@@ -12,8 +12,8 @@ Selected Christmas carol lyrics and sheet music in a variety of formats, ready f
 | [Large Print with Sheet Music](Christmas_Carols_Large_Print_Sheet_Music.pdf) | Portrait, one carol per page |
 | [iPad Edition with Sheet Music](Christmas_Carols_iPad_Landscape.pdf) | Landscape, one carol per page |
 | [Large Print Lyrics](Christmas_Carols_Large_Print_Lyrics.pdf) | Portrait, one carol per page, lyrics only |
-| [Two Carols per Page](Christmas_Carols_Two_Per_Page_Lyrics.pdf) | Portrait, lyrics only |
-| [Full Numbered Lyrics](Full_Numbered_Lyrics.pdf) | All available verses, numbered |
+| [Two Carols per Page](Christmas_Carols_Two_Per_Page_Lyrics.pdf) | Portrait, two carol per page, lyrics only |
+| [Full Numbered Lyrics](Full_Numbered_Lyrics.pdf) | All verses, numbered |
 
 ## Carols
 
